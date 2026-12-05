@@ -1,0 +1,35 @@
+
+LOAD-PIN PROJECT - EXPERIMENT RESULTS
+
+Training:
+Epochs: 300
+Training profiles: 30
+Profile length: 288 points
+Missing points: 1080
+Observed points: 7560
+
+LOAD-PIN RESULTS:
+MAE: 0.225557
+MSE: 0.065885
+RMSE: 0.256680
+
+ZERO-FILL BASELINE:
+MAE: 0.365626
+MSE: 0.140598
+RMSE: 0.374964
+
+IMPROVEMENT:
+MAE: 38.31%
+RMSE: 31.55%
+
+PREDICTION CHECK:
+Minimum: -0.091089
+Maximum: 0.441846
+Negative predictions: 49 out of 1080 (4.54%)
+
+LIMITATIONS:
+All 30 profiles were used during training.
+Independent test performance has not been established.
+Visual inspection shows that some sharp peaks are not reconstructed accurately.
+Some predictions fall below the normalized range [0,1].
+The implementation has not yet been verified as a 100% exact reproduction of the paper.

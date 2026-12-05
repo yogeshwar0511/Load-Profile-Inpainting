@@ -1,0 +1,43 @@
+Metric,Value
+Dataset,Pecan Street 10 Homes
+Number of Homes,10
+Complete Days,3
+Original Resolution,1 minute
+Working Resolution,5 minutes
+Daily Profile Length,288
+Number of Profiles,30
+Missing Duration,3 hours
+Missing Points/Profile,36
+Total Missing Points,1080
+Missing Interval,10:30–13:30
+Input Channels,3
+Temperature Input,Zero placeholder
+Training Epochs,301
+Batch Size,16
+Generator Features,64
+Discriminator Features,8
+Learning Rate,0.0003
+P2P Weight,0.5
+GAN Weight,0.02
+Feature Weight,0.2
+Generator Parameters,3091532
+Discriminator Parameters,43697
+Missing MAE,0.065773
+Missing MSE,0.008729
+Missing RMSE,0.09343
+Observed MAE,0.273659
+Observed MSE,1.410206
+Observed RMSE,1.187521
+Overall MAE,0.247674
+Overall MSE,1.235021
+Overall RMSE,1.111315
+Initial Total Loss,1.038206
+Final Total Loss,0.485365
+Initial P2P Loss,0.591828
+Final P2P Loss,0.257827
+Initial Coarse Loss,0.618852
+Final Coarse Loss,0.349689
+Initial Feature Loss,0.655478
+Final Feature Loss,0.011769
+Initial Discriminator Loss,2.192121
+Final Discriminator Loss,1.861625
